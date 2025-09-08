@@ -1,4 +1,4 @@
-# 📝 Student Details Form Web App
+# 📝 Student Details Form 
 
 ## 📌 Project Overview
 The **Student Details Form Web App** is a simple and responsive web application built with **HTML, CSS, and JavaScript**.  
@@ -15,13 +15,11 @@ It allows users to input student information, display it dynamically in a table,
 ---
 
 ## 🚀 Live Demo
-
-
+https://saalilakshmanan04.github.io/Student-form/
 ---
 
 ## 📂 GitHub Repository
-
-
+https://github.com/Saalilakshmanan04/Student-form
 ---
 
 ## 🛠️ Technologies Used
